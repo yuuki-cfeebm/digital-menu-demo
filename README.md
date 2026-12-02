@@ -1,7 +1,7 @@
 # Cardápio Digital — Brava Burger & Grill (modelo)
 
 Cardápio digital mobile-first com sacola, checkout sem login e envio do pedido formatado para o WhatsApp da loja.
-Feito em **Next.js 15 (App Router) + TypeScript + Tailwind CSS v4 + lucide-react**. Não usa banco de dados nem backend: o site é estático e pode ser publicado de graça na Vercel.
+Feito em **Next.js 15 (App Router) + TypeScript + Tailwind CSS v4 + lucide-react**. Não usa banco de dados nem backend.
 
 ## Rodando localmente
 
@@ -43,14 +43,6 @@ Tudo o que muda de uma loja para outra fica em **`src/data/storeConfig.ts`**:
 **Fotos:** use URLs do próprio cliente ou coloque os arquivos em `public/` (ex: `public/produtos/x-bacon.jpg` → `image: "/produtos/x-bacon.jpg"`). Se uma imagem não carregar, aparece um placeholder estilizado.
 
 **Adicionais:** crie o grupo uma vez em `addonGroups` e referencie em quantos produtos quiser via `addonGroupIds: ["doneness", "burgerExtras"]`.
-
-## Deploy na Vercel
-
-1. Suba o projeto para um repositório no GitHub.
-2. Em [vercel.com/new](https://vercel.com/new), importe o repositório. O framework Next.js é detectado sozinho e não precisa de variáveis de ambiente.
-3. Clique em **Deploy**. Para cada novo cliente: clone o repositório, edite o `storeConfig.ts` e crie um novo projeto na Vercel (dá para apontar um domínio próprio depois).
-
-Pela CLI: `npx vercel` (prévia) e `npx vercel --prod`.
 
 ## Estrutura
 
