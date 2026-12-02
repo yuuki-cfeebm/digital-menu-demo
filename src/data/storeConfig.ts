@@ -21,7 +21,7 @@ export const storeConfig: StoreConfig = {
   description:
     "Blends de carne moídos na casa, pão brioche artesanal e muito fogo. Hamburgueria artesanal no coração do Tatuapé.",
 
-  whatsapp: "5511910645078",
+  whatsapp: "5511914859324",
   phoneDisplay: "(11) 99999-9999",
   instagram: "bravaburger.sp",
   address: "Rua Tuiuti, 1234 — Tatuapé, São Paulo - SP",
